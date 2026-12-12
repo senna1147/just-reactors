@@ -190,7 +190,7 @@ workflow roda build + datagen + GameTests.
 559d5f1 Fix reactor automation, steam balance and GameTests
 45c982a Add GitHub Actions build and GameTest CI
 
-Remote: https://github.com/yay99857/just-reactors
+Remote: https://github.com/senna1147/just-reactors
 main: 45c982a226d32ea2573e82ca33dbfd2c12b7f4ba
 
 
